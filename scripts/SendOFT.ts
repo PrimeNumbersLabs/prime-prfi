@@ -77,5 +77,6 @@ task('lz:oft:send', 'Send tokens cross-chain using LayerZero technology')
             if (error?.data) {
                 console.error("Reverted with data:", error.data)
             }
+            throw error
         }
     })

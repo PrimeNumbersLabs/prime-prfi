@@ -5,12 +5,12 @@
 // - Fill in the environment variables
 import 'dotenv/config'
 
-import './scripts/SendOFT'
-
 import 'hardhat-deploy'
 import 'hardhat-contract-sizer'
 import '@nomiclabs/hardhat-ethers'
 import '@layerzerolabs/toolbox-hardhat'
+
+import './scripts/SendOFT'
 import { HardhatUserConfig, HttpNetworkAccountsUserConfig } from 'hardhat/types'
 
 import { EndpointId } from '@layerzerolabs/lz-definitions'
