@@ -153,8 +153,8 @@ describe('PRFI Test', function () {
         // Defining the amount of tokens to burn
         const tokensToBurn = ethers.utils.parseEther('1')
 
-        // Burning tokens from ownerA's address
-        await PRFIA.burn(ownerA.address, tokensToBurn)
+        // PRFI.burn(uint256) burns from msg.sender
+        await PRFIA.connect(ownerA).burn(tokensToBurn)
 
         // Fetching the final token balance of ownerA
         const finalBalance = await PRFIA.balanceOf(ownerA.address)
